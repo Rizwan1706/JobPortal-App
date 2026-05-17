@@ -4,11 +4,10 @@
   "description": "",
   "main": "index.js",
   "type": "module",
-  "scripts": {
-  "dev": "nodemon backend/index.js",
-  "build": "npm run build --prefix frontend",
+ "scripts": {
+  "build": "cd frontend && npm install && npm run build",
   "start": "node backend/index.js"
-},
+}
   "author": "Rizwan",
   "license": "ISC",
   "dependencies": {

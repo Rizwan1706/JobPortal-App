@@ -17,7 +17,9 @@ const PORT = process.env.PORT || 8000;
 const __dirname = path.resolve();
 
 const corsOption = {
-    origin: "http://localhost:5173",
+    origin: process.env.NODE_ENV === "production" 
+        ? "https://jobportal-app-5.onrender.com" 
+        : "https://jobportal-app-5.onrender.com",
     credentials: true
 };
 
